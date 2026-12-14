@@ -1,7 +1,7 @@
 {
   "name": "Sex Dares Card Game",
   "short_name": "SDCG",
-  "description": "Our first Web App for our SDCG challenge game.",
+  "description": "Our first Web App for our SDCG dares challenge game.",
   "start_url": "./index.html",
   "display": "standalone",
   "orientation": "portrait",
